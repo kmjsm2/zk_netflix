@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>현재 상영작</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__inner">
+        <a class="logo" href="#">ZK FLIX</a>
+        <nav class="nav">
+          <span class="nav__hint">TMDB · 현재 상영 중</span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero__content">
+          <p class="hero__eyebrow">오늘의 극장 라인업</p>
+          <h1 class="hero__title">지금 상영 중인 영화</h1>
+          <p class="hero__desc">
+            포스터를 눌러 TMDB에서 더 많은 정보를 확인할 수 있어요.
+          </p>
+        </div>
+        <div class="hero__fade" aria-hidden="true"></div>
+      </section>
+
+      <section class="row-section" aria-labelledby="now-playing-heading">
+        <div class="row-section__head">
+          <h2 id="now-playing-heading" class="row-section__title">지금 상영 중</h2>
+          <p class="row-section__subtitle" id="row-subtitle"></p>
+        </div>
+
+        <div class="status" id="status" role="status" aria-live="polite">
+          <span class="status__spinner" id="loading" hidden></span>
+          <span class="status__text" id="status-text">불러오는 중…</span>
+        </div>
+
+        <div class="movie-row" id="movie-row" hidden></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>데이터 제공: The Movie Database (TMDB)</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
